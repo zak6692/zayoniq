@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrainQuest Support</title>
+  <meta name="description" content="Support and FAQ for BrainQuest — train your mind daily with 27 brain games." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg-top: #0f1438;
+      --bg-bottom: #241452;
+      --accent: #7a3aed;
+      --teal: #0fb5d4;
+      --text: #ffffff;
+      --muted: #94a3c2;
+      --card: rgba(255,255,255,0.05);
+      --border: rgba(255,255,255,0.10);
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 48px; }
+    .logo {
+      width: 88px; height: 88px; margin: 0 auto 20px;
+      background: linear-gradient(135deg, var(--accent), var(--teal));
+      border-radius: 22px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 44px;
+      box-shadow: 0 12px 36px rgba(122, 58, 237, 0.4);
+    }
+    h1 {
+      font-size: 36px; font-weight: 700;
+      background: linear-gradient(90deg, #fff, #d4d4e8);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+    .tagline { color: var(--muted); font-size: 17px; }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 22px; font-weight: 600; margin-bottom: 16px;
+      color: var(--text);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 12px;
+    }
+    .faq-q {
+      font-weight: 600; color: var(--text); margin-bottom: 6px;
+    }
+    .faq-a {
+      color: var(--muted); font-size: 15px;
+    }
+    a { color: #9b7cf7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-card {
+      background: linear-gradient(135deg, rgba(122,58,237,0.15), rgba(15,181,212,0.12));
+      border: 1px solid rgba(122,58,237,0.3);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+    }
+    .email-btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 28px;
+      background: linear-gradient(135deg, var(--accent), var(--teal));
+      color: white;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .email-btn:hover { opacity: 0.92; text-decoration: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">🧠</div>
+      <h1>BrainQuest Support</h1>
+      <p class="tagline">Train your mind daily with 27 brain games</p>
+    </header>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="card">
+        <div class="faq-q">How do I track my progress?</div>
+        <div class="faq-a">Open the <strong>Stats</strong> tab to see your daily streak, games played, cognitive radar, and per-category competency scores.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">How is my daily streak calculated?</div>
+        <div class="faq-a">Your streak goes up by one each day you play at least one game. Missing a day resets it to zero.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">Can I change my daily goal?</div>
+        <div class="faq-a">Yes — go to the <strong>Profile</strong> tab and tap <em>Edit daily goal</em>.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">Is my data shared?</div>
+        <div class="faq-a">BrainQuest stores your progress locally on your device. Anonymous usage analytics are collected to improve the app and are not linked to your identity. See our Privacy Policy for details.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">How do I turn off notifications?</div>
+        <div class="faq-a">Open iOS <strong>Settings</strong> → <strong>BrainQuest</strong> → <strong>Notifications</strong>, or toggle <em>Daily reminders</em> in the Profile tab.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">Does BrainQuest work on iPad and Mac?</div>
+        <div class="faq-a">Yes — BrainQuest is a universal app and runs on iPhone, iPad, and Mac (Apple silicon).</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">How do I sign in to Game Center?</div>
+        <div class="faq-a">Tap <strong>Sign in to Game Center</strong> in the Profile tab, or enable Game Center from iOS Settings. This unlocks leaderboards and achievements.</div>
+      </div>
+
+      <div class="card">
+        <div class="faq-q">A game is crashing or behaving incorrectly</div>
+        <div class="faq-a">Please email us with the game name, your device model, and iOS version. We respond within 48 hours.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <div class="contact-card">
+        <p>Need more help? We'd love to hear from you.</p>
+        <a href="mailto:zayu6692@gmail.com" class="email-btn">📧 Email Support</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>BrainQuest — Train your mind daily.</p>
+      <p>&copy; 2026 Zayan Khan. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
